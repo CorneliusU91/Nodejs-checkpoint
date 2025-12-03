@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "@heroui/input-otp": "^2.1.27",
+    "otp-generator": "^4.0.1",
+    "password-generator": "^2.3.2"
+  }
+}
